@@ -27,3 +27,5 @@ npm install
 node Server.mjs
 npm run client
 
+## Architecture Diagram 
+<img width="800" height="2000" alt="Vertical Modern System Architecture Diagram 1" src="https://github.com/user-attachments/assets/ee51903f-c709-4ab8-989e-f8207547c691" />
